@@ -1,0 +1,29 @@
+
+#about, #policy, #terms {
+    margin-top: 30px;
+    width: 60%;
+    justify-self: center;
+}
+
+main h1 {
+    justify-self: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+main h2 {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+p {
+    margin: 5px 0px 10px 0px;
+}
+
+ul li {
+    margin: 5px 0px 5px 30px;
+}
+
+ul {
+    margin-bottom: 20px;
+}

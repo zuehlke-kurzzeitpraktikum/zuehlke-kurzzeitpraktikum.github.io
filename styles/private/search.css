@@ -1,0 +1,90 @@
+#search-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#search-query {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    margin-right: 10px;
+    font-size: 1rem;
+    transition: box-shadow 0.3s ease;
+}
+
+select, button, i, option, optgroup {
+    cursor: pointer;
+}
+
+.searchbar {
+    width: 30%;
+}
+
+input[type="text"] {
+    cursor: text;
+}
+
+
+#search-area input:active, #search-area input:focus, #search-area select:hover, #search-area select:active, #search-area select:focus, #search-area button:active, #search-area button:focus {
+    outline: none;
+    box-shadow: 0 0 10px var(--button-light-color);
+}
+
+#search-button {
+    background-color: var(--primary-color);
+    color: var(--text-light-color);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    font-size: 1rem;
+}
+
+#search-button:hover {
+    background-color: var(--button-light-color);
+    transform: scale(1.05);
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.filters * {
+    width: 14.8%;
+}
+
+.filters select {
+    padding: 10px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: var(--secondary-color);
+    color: var(--text-dark-color);
+    transition: background-color 0.3s;
+}
+
+#results {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-direction: column;
+}
+
+.config {
+    width: 90%;
+}

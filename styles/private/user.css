@@ -1,0 +1,105 @@
+/* user.css */
+
+/* User Information Section */
+#user-info {
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin-bottom: 20px;
+}
+
+#user-info h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+#user-info p {
+    margin: 5px;
+    color: var(--text-dark-color);
+}
+
+#user-info span {
+    font-weight: bold;
+}
+
+/* User confs Section */
+#user-confs {
+    padding: 20px;
+    border-radius: var(--border-radius);
+}
+
+#user-confs h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+#user-confs-list {
+    list-style: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+#user-confs-list * {
+    cursor: pointer;
+}
+
+#user-confs-list article {
+    background-color: var(--text-light-color);
+    padding: 15px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#user-confs-list article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.conf {
+    margin-right: 15px;
+}
+
+.conf-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.conf-header h3 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+.conf-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.conf-meta p {
+    margin: 0 10px 0 0;
+    color: var(--text-dark-color);
+}
+
+.conf-description {
+    color: var(--text-dark-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #user-info, #user-confs {
+        padding: 15px;
+    }
+
+    .conf-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .conf-meta p {
+        margin: 5px 0;
+    }
+}

@@ -1,0 +1,135 @@
+/* 
+STYLING STILL NEEDED!
+*/
+
+/* Config Page Styles */
+#config-title {
+    text-align: center;
+    font-size: x-large;
+    margin-top: 30px !important;
+    margin-bottom: 15px;
+}
+
+.no-tuning-parts {
+    font-weight: normal;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+main h2, main h1 {
+    font-size: large;
+}
+
+#config-car-name {
+    text-align: center;
+}
+
+.left-header {
+    display: flex;        
+    align-items: center;
+    padding: 20px;
+}
+
+#right-header {
+    width: 40%;
+    padding: 20px;
+}
+
+.config-image {
+   width: 80%; 
+}
+
+#header {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.chart-container {
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-end;
+    margin: 10px;
+}
+
+.chart {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+}
+
+.chart .chartjs-axis-label {
+    width: 400px; 
+    text-align: right;
+}
+
+.chart .chartjs-bar {
+    flex-grow: 1; 
+}
+
+.config-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.config-section {
+    background-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+}
+
+.config-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.config-section img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    margin-bottom: 10px;
+}
+
+.config-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.config-section h3 {
+    color: var(--text-dark-color);
+    margin-bottom: 10px;
+}
+
+.config-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--text-dark-color);
+}
+
+.config-section ul li {
+    margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .config-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .config-section {
+        width: 90%;
+    }
+}

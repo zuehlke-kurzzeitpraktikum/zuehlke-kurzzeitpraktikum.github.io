@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <link href="/favicon.svg" rel="icon">
+        <meta content="IE=edge" http-equiv="X-UA-Compatible">
+        <meta content="index, follow" name="robots">
+        <meta content="CTC" name="author">
+        <meta content="Create, save, and share your favorite car designs from video games with Car Config Creator! Perfect for gamers and car lovers who want to bring their dream cars to life." name="description">
+        <link href="/styles/index.css" rel="stylesheet">
+        <link href="/styles/private/sidebar.css" rel="stylesheet">
+        <link href="/styles/private/rightsidebar.css" rel="stylesheet">
+        <link href="/styles/private/config/new.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+        <script defer src="/scripts/index.js"></script>
+        <script defer src="/scripts/private/config/edit.js"></script>
+        <title>Edit Configuration | CTC</title>
+    </head>
+    <body>
+        <header>
+            <div class="left flex-center">
+                <a href="/"><img alt="Logo" id="header-logo" src="/images/logo.svg"></a>
+            </div>
+
+            <div class="middle flex-center">
+                <h1 id="header-title">Edit Configuration</h1>
+            </div>
+
+            <div class="right flex-center">
+                <div class="header-buttons flex-center">
+                    <button id="header-button">Login</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <aside class="sidebar">
+                <ul>
+                    <li><a href="/pages/dashboard/"><i class="fas fa-home"></i><span>Home</span></a></li>
+                    <li><a href="/pages/config/new/"><i class="fas fa-edit"></i><span>New Config</span></a></li>
+                    <li><a href="/pages/search"><i class="fas fa-search"></i><span>Search</span></a></li>
+                    <li><a href="/auth/settings"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+                </ul>
+            </aside>
+
+            <aside class="right-sidebar">
+                <ul>
+                    <li id="sidebar-delete"><a id="delete-icon"><i
+                            class="fas fa-trash"></i><span>Delete Config</span></a></li>
+                </ul>
+            </aside>
+
+            <noscript>
+                <section class="noscript-area flex-center">
+                    <p>This website requires JavaScript to be enabled to function properly.</p>
+                </section>
+            </noscript>
+
+            <section class="flex-center" id="main-section">
+                <article class="content">
+                    <form action="/api/config/edit" id="edit-config-form" method="POST">
+                        <label for="config-name">Configuration Name:</label>
+                        <input id="config-name" name="config-name" placeholder="Configuration Name" required
+                               type="text">
+
+                        <label for="config-car">Car:</label>
+                        <select id="config-car" name="config-car" required>
+                            <option disabled selected value="">Select a car</option>
+                        </select>
+
+                        <label for="config-engine">Engine:</label>
+                        <select id="config-engine" name="config-engine">
+                            <option disabled selected value="">Select an engine. Not Required</option>
+                        </select>
+
+                        <label for="config-tires">Tire:</label>
+                        <select id="config-tires" name="config-tires">
+                            <option disabled selected value="">Select a tire. Not Required</option>
+                        </select>
+
+                        <label for="config-frontspoiler">Front Spoiler:</label>
+                        <select id="config-frontspoiler" name="config-frontspoiler">
+                            <option disabled selected value="">Select a front spoiler. Not Required</option>
+                        </select>
+
+                        <label for="config-heckspoiler">Heck Spoiler:</label>
+                        <select id="config-heckspoiler" name="config-heckspoiler">
+                            <option disabled selected value="">Select a heck spoiler. Not Required</option>
+                        </select>
+
+                        <label for="config-brakes">Brakes:</label>
+                        <select id="config-brakes" name="config-brakes">
+                            <option disabled selected value="">Select brakes. Not Required</option>
+                        </select>
+                        <button type="submit">Save Changes</button>
+                    </form>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <div class="left flex-center">
+                <span id="footer-contact">Contact us at <a href="mailto:contact@CTC.com">contact@CTC.com</a></span>
+            </div>
+
+            <div class="middle flex-center">
+                <p>&copy; 2025 CTC</p>
+            </div>
+
+            <div class="right flex-center">
+                <section class="footer-links flex-center">
+                    <a href="/pages/about" id="footer-about">About</a>
+                    <a href="/pages/privacy" id="footer-privacy">Privacy</a>
+                    <a href="/pages/terms" id="footer-terms">Terms</a>
+                </section>
+            </div>
+        </footer>
+    </body>
+</html>

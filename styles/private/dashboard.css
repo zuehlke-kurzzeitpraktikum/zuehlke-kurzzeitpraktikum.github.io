@@ -1,0 +1,90 @@
+/* 
+STYLING STILL NEEDED!
+*/
+
+.config {
+    background-color: var(--text-light-color);
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.config:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.config:hover *, .config:hover p {
+    cursor: pointer !important;
+}
+
+
+.config-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.config-image {
+    height: 6.25rem;
+    width: auto;
+}
+
+.config-author {
+    font-size: 0.8rem;
+    color: var(--text-dark-color);
+}
+
+.config-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.config-meta p {
+    margin: 0 10px;
+    color: var(--text-dark-color);
+}
+
+.config h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--primary-color);
+}
+
+.config p {
+    margin: 5px 0;
+    color: var(--text-dark-color);
+}
+
+.no-more-confs {
+    font-size: 1rem;
+    text-align: center;
+    margin: 20px 20px 30px;
+}
+
+.admin-button {
+    background-color: var(--primary-color);
+    color: var(--text-light-color);
+    border: none;
+    border-radius: var(--border-radius);
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.admin-button:hover {
+    background-color: var(--button-light-color);
+    color: var(--text-dark-color);
+    transform: scale(1.05);
+}
+
+.admin-button:active {
+    transform: scale(0.95);
+}
